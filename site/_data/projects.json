@@ -34,6 +34,21 @@
     "link": "/projects/local-pdf-rag-system/"
   },
   {
+    "num": "12",
+    "title": "WortQuest — Gamified Language Learning Platform",
+    "description": "Independent, local-first EdTech web application that turns structured vocabulary lists into interactive German practice, with multilingual content, error-based review and progress tracking.",
+    "tags": [
+      "Software Engineering",
+      "EdTech",
+      "JavaScript",
+      "Local-first"
+    ],
+    "link": "/projects/wortquest/",
+    "status": "Beta · In development",
+    "demo": "https://sadrjahani.github.io/WortQuest/",
+    "code": "https://github.com/sadrjahani/WortQuest"
+  },
+  {
     "num": "04",
     "title": "Neo4j Semantic Search for LLM Apps",
     "description": "Consent-based data collection on GCP feeding a Neo4j graph that powers semantic search for LLM applications, built at Goodfolio.",

@@ -1,16 +1,21 @@
 <div class="page-header">
   <h1>Selected work</h1>
-  <p class="lede">Applied work spanning RAG, LLM agents, graph retrieval, forecasting, and NLP — drawn from research, industry roles and public projects. Currently building in public: a ReAct agent from scratch, a LangChain rebuild and a GraphRAG project (<a href="https://github.com/sadrjahani">github.com/sadrjahani</a>).</p>
+  <p class="lede">Applied work spanning RAG, LLM agents, graph retrieval, forecasting, NLP, and independent software products — drawn from research, industry roles and public projects. Currently building in public: a ReAct agent from scratch, a LangChain rebuild and a GraphRAG project (<a href="https://github.com/sadrjahani">github.com/sadrjahani</a>).</p>
 </div>
 
   <section>
     <div class="proj-grid reveal">
       {% for proj in site.data.projects %}
       <div class="proj-card">
+        {% if proj.status %}<div><span class="proj-status status-active">{{ proj.status | escape }}</span></div>{% endif %}
         <h3>{{ proj.title }}</h3>
         <p>{{ proj.description }}</p>
         <div class="proj-tags">{% for tag in proj.tags %}<span>{{ tag }}</span>{% endfor %}</div>
-        <a href="{{ proj.link | default: '#' }}" class="proj-link">View project</a>
+        <div class="proj-actions">
+          <a href="{{ proj.link | relative_url }}" class="proj-link" aria-label="View project: {{ proj.title | escape }}">View project</a>
+          {% if proj.demo %}<a href="{{ proj.demo }}" class="proj-link" aria-label="Live demo: {{ proj.title | escape }}">Live demo <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>{% endif %}
+          {% if proj.code %}<a href="{{ proj.code }}" class="proj-link" aria-label="Source code: {{ proj.title | escape }}"><i class="fa-brands fa-github" aria-hidden="true"></i> Source code</a>{% endif %}
+        </div>
       </div>
       {% endfor %}
     </div>
